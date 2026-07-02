@@ -1,0 +1,25 @@
+Remotion Transition Guide
+
+fade()
+
+Crossfade between scenes.
+
+slide()
+
+Slide transition.
+
+wipe()
+
+Directional wipe.
+
+spring()
+
+Natural animation.
+
+Sequence
+
+Wrap every scene inside a Sequence component.
+
+AbsoluteFill
+
+Use AbsoluteFill as root component.

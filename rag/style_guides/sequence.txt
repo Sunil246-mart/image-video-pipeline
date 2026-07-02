@@ -1,0 +1,11 @@
+Sequence
+
+Each image becomes one Sequence.
+
+Duration is measured in frames.
+
+fps = 30
+
+Transition between sequences.
+
+Images rendered using Img component.

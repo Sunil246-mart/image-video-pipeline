@@ -1,0 +1,10 @@
+Style Name: Corporate
+
+Characteristics:
+- Professional
+- Minimal transitions
+- Clean typography
+- Neutral colors
+- Moderate pacing
+- Simple captions
+- Stable framing

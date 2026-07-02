@@ -1,0 +1,13 @@
+Captions
+
+Use absolute positioning.
+
+Keep font size consistent.
+
+Avoid long captions.
+
+Maximum 8 words.
+
+Center alignment preferred.
+
+White text on dark overlay.
